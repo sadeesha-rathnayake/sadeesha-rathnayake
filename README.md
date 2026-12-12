@@ -105,7 +105,11 @@ Stay tuned for upcoming projects!
 
 ## 📈 Contribution Activity
 
-[![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=sadeesha-rathnayake&bg_color=0d1117&color=58a6ff&line=38bdf8&point=ffffff&area=true&hide_border=true)](https://github.com/sadeesha-rathnayake)
+<div align="center">
+  
+  <img src="https://ghchart.rshah.org/38bdf8/sadeesha-rathnayake" alt="GitHub Contribution Calendar" width="100%"/>
+  
+</div>
 
 
 <!-- ==================== CONTACT ==================== -->
