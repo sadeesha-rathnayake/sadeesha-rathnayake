@@ -102,13 +102,11 @@ Stay tuned for upcoming projects!
 
 <!-- ==================== CONTRIBUTION GRAPH ==================== -->
 
+
 ## 📈 Contribution Activity
 
-<div align="center">
+[![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=sadeesha-rathnayake&bg_color=0d1117&color=58a6ff&line=38bdf8&point=ffffff&area=true&hide_border=true)](https://github.com/sadeesha-rathnayake)
 
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sadeesha-rathnayake&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Graph"/>
-
-</div>
 
 <!-- ==================== CONTACT ==================== -->
 
