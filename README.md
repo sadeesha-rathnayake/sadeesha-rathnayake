@@ -106,10 +106,15 @@ Stay tuned for upcoming projects!
 ## 📈 Contribution Activity
 
 <div align="center">
-  
-  <img src="https://ghchart.rshah.org/38bdf8/sadeesha-rathnayake" alt="GitHub Contribution Calendar" width="100%"/>
-  
+
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sadeesha-rathnayake&theme=tokyonight" width="100%" alt="GitHub Contribution Activity"/>
+
+  <br/>
+
+  <sub>Consistency • Learning • Development</sub>
+
 </div>
+
 
 
 <!-- ==================== CONTACT ==================== -->
